@@ -1,0 +1,8 @@
+Model Information:
+* title:	Toilet
+* source:	https://sketchfab.com/3d-models/toilet-39750de9fd6d4d948807916cbfa552d9
+* author:	Xalkomak (https://sketchfab.com/Xalkomak)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
